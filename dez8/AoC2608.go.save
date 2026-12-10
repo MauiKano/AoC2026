@@ -1,0 +1,26 @@
+package main
+
+import "fmt"
+
+func main() {
+	var stack []int
+
+	// Push onto stack
+	stack = append(stack, 10)
+	stack = append(stack, 20)
+	stack = append(stack, 30)
+
+	// Peek at top element without removing
+	top := stack[len(stack)-1]
+	fmt.Println("Top:", top) // 30
+
+	// Pop from stack
+	val := stack[len(stack)-1]
+	stack = stack[:len(stack)-1]
+	fmt.Println("Popped:", val) // 30
+
+	// Check if empty
+	if len(stack) == 0 {
+		fmt.Println("Stack is empty")
+	}
+}
